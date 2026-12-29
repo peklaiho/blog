@@ -18,7 +18,7 @@ The best way to contact me is by email: **pekka.i.laiho** (at) **gmail.com**
 
 I have also developed some personal projects:
 
-* [DGI tool](https://dgitool.com/) &mdash; Tool for analyzing dividend stock portfolios
+* [Deven](https://github.com/peklaiho/deven) &mdash; Tool for managing VMs for development environments
 * [MadLisp](https://madlisp.com/) &mdash; Programming language in style of Lisp
 * [Stagger](https://github.com/peklaiho/stagger) &mdash; Static website generator, used to make this site
 
