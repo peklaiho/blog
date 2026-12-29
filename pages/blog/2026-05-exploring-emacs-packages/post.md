@@ -1,6 +1,7 @@
 ---
 title: "Exploring Emacs Packages"
 date: "2026-05-10"
+edited: "2026-12-29"
 tags: [emacs]
 ---
 
@@ -63,3 +64,9 @@ As I am writing this, I did not install Embark yet, but will probably try it soo
 ## Conclusion
 
 Changing the core workflows (such as completions and search) of your editor is a big deal. Change can be difficult after years of doing things in a particular way and developing a muscle-memory. But I feel like I managed to transition really well and now I feel slightly more productive with Emacs than before. The packages listed here seem to be widely recommended within the Emacs community. They are also actively maintained, highly customizable, and integrate well within standard Emacs functionality.
+
+## Update
+
+It turned out that I used the packages described in this post for only two months. I went back to my old setup of using Swiper and Ivy in July. Turns out that sometimes using what works is better than going after what is popular. I could never get `consult-line` to work exactly like I wanted whereas searching with Swiper feels perfect. Also I prefer the less obtrusive completions of ido-mode which fit on one line rather than Vertico which takes up more screen estate. The extra metadata and context provided by Marginalia is not really necessary either. For example, I usually remember what major mode each buffer uses.
+
+One of the reasons behind the original switch was the idea that I should be using packages which are more actively maintained and developed. But I have been rethinking this as well. First, if something already works as intended, there may be no need for updates unless bugs are found. Secondly, creating a fork and making my own changes to an existing package is trivial in the post-LLM age. Thus having an active maintainer is less of a necessity than before.
